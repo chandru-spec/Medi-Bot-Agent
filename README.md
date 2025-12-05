@@ -274,6 +274,7 @@ streamlit run main.py
 
 3. Frontend + FastAPI (Alternative)
 Bash# Terminal 1 - Start FastAPI
+
 uvicorn backend:app --reload --port=8000
 
 # Terminal 2 - Start React Frontend
@@ -283,13 +284,6 @@ npm start
 
 Open → http://localhost:3000
 
-🌐 Supported Languages
-Language,Code,Voice Input,Voice Output,Medical Terms Accuracy
-English,en,Yes,Yes,High
-தமிழ் (Tamil),ta,Yes,Yes,High
-മലയാളം (Malayalam),ml,Yes,Yes,High
-తెలుగు (Telugu),te,Yes,Yes,High
-हिन्दी (Hindi),hi,Yes,Yes,High
   GitHub stars
 Made with ❤️ for accessible healthcare in India and beyond
 ~ Chandru (@chandru-spec)

@@ -51,13 +51,6 @@ The project includes multiple backend implementations:
 - Perplexity API key
 - Tesseract OCR (for image processing)
 
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd medi-bot
-
 **Backend Setup**Bash# Install Python dependencies
 pip install -r requirements.txt
 
@@ -141,6 +134,7 @@ opencv-python
 speechrecognition
 pyttsx3
 python-dotenv
+
 ### Frontend Dependencies
 JSON{
 &nbsp;&nbsp;"react": "^19.2.0",
@@ -148,6 +142,7 @@ JSON{
 &nbsp;&nbsp;"tailwindcss": "^3.4.16",
 &nbsp;&nbsp;"react-scripts": "5.0.1"
 }
+
 ### AI Models
 
 **Primary Model**: Perplexity sonar-pro
@@ -159,6 +154,7 @@ JSON{
 ### Environment Variables
 Create a .env file with:
 envPERPLEXITY_API_KEY=your_perplexity_api_key_here
+
 ### Customization
 
 **Languages**: Modify SUPPORTED_LANGUAGES in backend files
@@ -213,9 +209,7 @@ texti want to creare readme file for my github projrect i have provided my strcu
 https://github.com/chandru-spec/Medi-Bot-Agent.gitHere's a professional, clean, and GitHub-ready README.md for your project based on the folder structure and details you shared. It's fully optimized with badges, emojis, proper sections, and direct link to your repo.
 Markdown# Medi-Bot 🤖🏥
 
-**An Advanced AI-Powered Multilingual Medical Assistant with Document Analyzer**
 
-<img src="https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/LangGraph-Ready-FF4B4B" alt="LangGraph"> <img src="https://img.shields.io/badge/Perplexity-sonar--pro-7B4DFF" alt="Perplexity"> <img src="https://img.shields.io/badge/Multilingual-5_Languages-28A745" alt="5 Languages">
 
 Live Demo: [https://medi-bot.chandru-spec.live](https://medi-bot.chandru-spec.live) *(coming soon)*  
 GitHub: https://github.com/chandru-spec/Medi-Bot-Agent
@@ -250,7 +244,8 @@ Medi-Bot-Agent/
 ├── .env.example
 ├── chroma_db/                # Persistent vector database
 └── medical_documents/        # Sample medical PDFs/images
-text---
+
+---
 
 ## 🚀 Quick Start
 
@@ -263,11 +258,11 @@ text---
 
 ### 1. Clone & Setup
 
-```bash
+
 git clone https://github.com/chandru-spec/Medi-Bot-Agent.git
 cd Medi-Bot-Agent
-2. Backend (Recommended: Streamlit Full Version)
-Bash# Install dependencies
+
+# Install dependencies
 pip install -r requirements.txt
 
 # Copy env file and add your key
@@ -276,8 +271,7 @@ cp .env.example .env
 
 # Run the full-featured version
 streamlit run main.py
-Or run lightweight version:
-Bashstreamlit run app.py
+
 3. Frontend + FastAPI (Alternative)
 Bash# Terminal 1 - Start FastAPI
 uvicorn backend:app --reload --port=8000
@@ -286,104 +280,16 @@ uvicorn backend:app --reload --port=8000
 cd frontend
 npm install
 npm start
+
 Open → http://localhost:3000
 
 🌐 Supported Languages
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-LanguageCodeVoice InputVoice OutputMedical Terms AccuracyEnglishenYesYesHighதமிழ் (Tamil)taYesYesHighമലയാളം (Malayalam)mlYesYesHighతెలుగు (Telugu)teYesYesHighहिन्दी (Hindi)hiYesYesHigh
-
-🛠️ Tech Stack
-Backend
-
-FastAPI / Streamlit
-LangChain + LangGraph
-Perplexity sonar-pro model
-ChromaDB (vector store)
-Sentence-Transformers/all-MiniLM-L6-v2 (embeddings)
-PyPDF2, pytesseract, OpenCV
-
-Frontend
-
-React 19
-Tailwind CSS
-React Query, Context API
-Web Speech API (voice)
-
-
-📱 Screenshots
-(Add screenshots later in /screenshots folder and link here)
-Markdown![Chat Interface](/screenshots/chat.png)
-![Document Analysis](/screenshots/document-analysis.png)
-![Voice Mode](/screenshots/voice-mode.png)
-
-⚕️ Important Medical Disclaimer
-This tool is for educational and informational purposes only.
-It is NOT a substitute for professional medical advice, diagnosis, or treatment.
-Always seek the advice of qualified healthcare providers for any medical condition.
-The developers and contributors are not liable for any misuse or misinterpretation of the AI-generated responses.
-
-🤝 Contributing
-Contributions are welcome! Feel free to:
-
-Fork the repo
-Create a feature branch (git checkout -b feature/amazing-feature)
-Commit your changes (git commit -m 'Add amazing feature')
-Push and open a Pull Request
-
-Please follow code style and add tests where possible.
-
-⭐ Show Your Support
-If this project helped you or you found it useful, please give it a star!
-It means a lot and helps others discover Medi-Bot.
-
+Language,Code,Voice Input,Voice Output,Medical Terms Accuracy
+English,en,Yes,Yes,High
+தமிழ் (Tamil),ta,Yes,Yes,High
+മലയാളം (Malayalam),ml,Yes,Yes,High
+తెలుగు (Telugu),te,Yes,Yes,High
+हिन्दी (Hindi),hi,Yes,Yes,High
   GitHub stars
-
-
 Made with ❤️ for accessible healthcare in India and beyond
 ~ Chandru (@chandru-spec)

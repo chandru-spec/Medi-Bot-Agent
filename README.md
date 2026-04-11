@@ -75,19 +75,22 @@ Emergency  Symptom    Doctor     File
 ---
 
 ## Project Structure
+
+```
 Medi-Bot-Agent/
-├── backend.py          # FastAPI REST backend (full CRUD + file upload)
-├── main.py             # Advanced Streamlit version (recommended)
-├── app.py              # Lightweight Streamlit version
+├── backend.py            # FastAPI REST backend
+├── main.py               # Advanced Streamlit version
+├── app.py                # Lightweight Streamlit version
 ├── requirements.txt
 ├── .env.example
 ├── frontend/
 │   ├── src/
-│   │   └── components/ # Modular React components
+│   │   └── components/   # React components
 │   ├── public/
 │   └── package.json
-├── chroma_db/          # Persistent vector database
-└── medical_documents/  # Sample medical PDFs and images
+├── chroma_db/            # Vector database
+└── medical_documents/    # Sample PDFs and images
+```
 
 ---
 

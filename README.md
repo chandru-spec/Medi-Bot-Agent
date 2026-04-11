@@ -28,28 +28,33 @@ responses with real-time citations from Perplexity's sonar-pro model.
 ---
 
 ## Architecture
+
+```
 User Input (text / voice)
-│
-▼
-Language Detector
-(EN / TA / HI / TE / ML)
-│
-▼
-LangGraph Orchestrator
-┌───────────────────────────────────────┐
-│                                       │
-▼               ▼           ▼           ▼
-Emergency     Symptom     Doctor      File Analysis
-Agent       Reasoning   Search        Agent
-Agent       Agent      (PDF + Image)
-│               │           │           │
-└───────────────┴───────────┴───────────┘
-│
-Perplexity API
-(live medical data + citations)
-│
-▼
-Streamed Response to User
+         │
+         ▼
+  Language Detector
+  (EN / TA / HI / TE / ML)
+         │
+         ▼
+  LangGraph Orchestrator
+         │
+    ┌────┴──────────────────────────┐
+    │         │          │          │
+    ▼         ▼          ▼          ▼
+Emergency  Symptom    Doctor     File
+  Agent   Reasoning   Search   Analysis
+           Agent      Agent     Agent
+    │         │          │          │
+    └────┬──────────────────────────┘
+         │
+         ▼
+   Perplexity API
+   (live data + citations)
+         │
+         ▼
+  Streamed Response
+```
 
 ---
 
